@@ -1,4 +1,4 @@
-# colloction Mobile App
+# Colloction Mobile App
 
 A new Flutter project.
 
